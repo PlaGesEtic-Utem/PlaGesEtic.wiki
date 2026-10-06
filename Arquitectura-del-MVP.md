@@ -1,6 +1,6 @@
 # Arquitectura del MVP de plaGesEtic
 
-Versión documental 1.0. Plataforma de Gestión Ética de Participantes y Datos de Investigación del Observatorio UX / UXLab UTEM. Documentación: Catalina Araniz. Integración del PR de documentación pendiente.
+Versión documental 1.0. Plataforma de Gestión Ética de Participantes y Datos de Investigación del Observatorio UX / UXLab UTEM. Documentación: Catalina Araniz. PR de documentación integrado en la rama main.
 
 ## Alcance y stack
 
@@ -39,18 +39,18 @@ GET /exportaciones/{id} consulta el estado y GET /exportaciones/{id}/descarga en
 
 | Entrega | Versión | Archivos en el repositorio |
 | --- | --- | --- |
-| C4 Nivel 3 | 1.1 | [Draw.io](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/diagramas/c4/C4_Nivel3_Backend_plaGesEtic.drawio) · [SVG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/diagramas/c4/C4_Nivel3_Backend_plaGesEtic.svg) · [PNG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/diagramas/c4/C4_Nivel3_Backend_plaGesEtic.png) |
-| Registro con consentimiento | 1.1 | [Draw.io](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/diagramas/uml/UML_Registro_Consentimiento_plaGesEtic.drawio) · [SVG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/diagramas/uml/UML_Registro_Consentimiento_plaGesEtic.svg) · [PNG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/diagramas/uml/UML_Registro_Consentimiento_plaGesEtic.png) |
-| Exportación desidentificada | 1.0 | [Draw.io](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/diagramas/uml/UML_Exportacion_Desidentificada_plaGesEtic.drawio) · [SVG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/diagramas/uml/UML_Exportacion_Desidentificada_plaGesEtic.svg) · [PNG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/diagramas/uml/UML_Exportacion_Desidentificada_plaGesEtic.png) |
-| Especificación técnica v1.0 | Documentación | [MD](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/especificacion-tecnica/Especificacion_Tecnica_v1_0_plaGesEtic.md) · [DOCX](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/especificacion-tecnica/Especificacion_Tecnica_v1_0_plaGesEtic.docx) |
-| Autenticación y roles | Documentación | [MD](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/autenticacion/Documentacion_Autenticacion_Roles_plaGesEtic.md) · [DOCX](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/autenticacion/Documentacion_Autenticacion_Roles_plaGesEtic.docx) |
-| Catálogo API integrado | 1.0 | [60 endpoints](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/especificacion-tecnica/Catalogo_API_Integrado_v1_0_plaGesEtic.md) |
+| C4 Nivel 3 | 1.1 | [Draw.io](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/diagramas/c4/C4_Nivel3_Backend_plaGesEtic.drawio) · [SVG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/diagramas/c4/C4_Nivel3_Backend_plaGesEtic.svg) · [PNG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/diagramas/c4/C4_Nivel3_Backend_plaGesEtic.png) |
+| Registro con consentimiento | 1.1 | [Draw.io](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/diagramas/uml/UML_Registro_Consentimiento_plaGesEtic.drawio) · [SVG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/diagramas/uml/UML_Registro_Consentimiento_plaGesEtic.svg) · [PNG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/diagramas/uml/UML_Registro_Consentimiento_plaGesEtic.png) |
+| Exportación desidentificada | 1.0 | [Draw.io](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/diagramas/uml/UML_Exportacion_Desidentificada_plaGesEtic.drawio) · [SVG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/diagramas/uml/UML_Exportacion_Desidentificada_plaGesEtic.svg) · [PNG](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/diagramas/uml/UML_Exportacion_Desidentificada_plaGesEtic.png) |
+| Especificación técnica v1.0 | Documentación | [MD](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/especificacion-tecnica/Especificacion_Tecnica_v1_0_plaGesEtic.md) · [DOCX](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/especificacion-tecnica/Especificacion_Tecnica_v1_0_plaGesEtic.docx) |
+| Autenticación y roles | Documentación | [MD](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/autenticacion/Documentacion_Autenticacion_Roles_plaGesEtic.md) · [DOCX](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/autenticacion/Documentacion_Autenticacion_Roles_plaGesEtic.docx) |
+| Catálogo API integrado | 1.0 | [60 endpoints](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/especificacion-tecnica/Catalogo_API_Integrado_v1_0_plaGesEtic.md) |
 
-![C4 Nivel 3](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/diagramas/c4/C4_Nivel3_Backend_plaGesEtic.png?raw=true)
+![C4 Nivel 3](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/diagramas/c4/C4_Nivel3_Backend_plaGesEtic.png?raw=true)
 
-Los enlaces apuntan a la rama `docs/especificacion-mvp-v1-0`, mientras el PR de documentación permanece pendiente de revisión e integración. Después de integrar el PR, se actualizarán a `main` y se registrará el enlace del PR. La vista C4 describe dependencias lógicas y las secuencias describen el comportamiento esperado; la verificación del código se registra por separado.
+El PR de documentación está integrado y los enlaces apuntan a la rama `main`. La vista C4 describe dependencias lógicas y las secuencias describen el comportamiento esperado; la verificación del código se registra por separado.
 
-El [ADR-001: stack tecnológico](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/decisiones/ADR-001-stack-tecnologico.md) conserva la decisión aceptada según el registro de origen en Drive. Su [índice](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/docs/especificacion-mvp-v1-0/docs/decisiones/README.md) enlaza el registro. La especificación v1.0 concreta el diseño con el DER v3 y sus cuatro esquemas; los temas abiertos se mantienen en su sección 9.
+El [ADR-001: stack tecnológico](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/decisiones/ADR-001-stack-tecnologico.md) conserva la decisión aceptada según el registro de origen en Drive. Su [índice](https://github.com/PlaGesEtic-Utem/PlaGesEtic/blob/main/docs/decisiones/README.md) enlaza el registro. La especificación v1.0 concreta el diseño con el DER v3 y sus cuatro esquemas; los temas abiertos se mantienen en su sección 9.
 
 ## Validación y decisiones pendientes
 
@@ -64,6 +64,7 @@ Antes de cerrar implementación: precisar sesión restringida del primer ingreso
 | --- | --- |
 | 0.2 | Integración inicial de API, consentimiento y matriz de seudonimización |
 | 1.0 | Consolidación con DER y diccionario v3, matriz v3 y consentimiento v2; cuatro esquemas, 22 tablas, 60 rutas y seis roles; referencia a ADR-001 y actualización de su índice |
+| Publicación de la Wiki | PR de documentación integrado y enlaces de documentos y diagramas actualizados a main |
 | C4 y registro 1.1 | Ética separada, permisos por operación, auditoría previa, UX Lab ID interno y documentos versionados |
 | Exportación 1.0 | Entidades de exportación, aprobación de Estudiante, códigos independientes, .zip y descarga vigente |
 
